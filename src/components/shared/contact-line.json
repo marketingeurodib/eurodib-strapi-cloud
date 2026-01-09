@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_contact_lines",
+  "info": {
+    "displayName": "contactLine"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

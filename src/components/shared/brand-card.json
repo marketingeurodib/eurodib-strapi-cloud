@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_shared_brand_cards",
+  "info": {
+    "displayName": "brandCard"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "link": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "View Products >"
+    }
+  },
+  "config": {}
+}

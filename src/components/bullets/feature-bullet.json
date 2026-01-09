@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_bullets_feature_bullets",
+  "info": {
+    "displayName": "FeatureBullet"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
